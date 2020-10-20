@@ -13,7 +13,7 @@ For more security, raw passwords are not stored in the database. Instead of that
 
 5. Follow following functionality
 
-You cannot follow yourself but you can see your recent post in your Newsfeed.More importantly, Your profile visitor can your post directly order by recent date in your profile
+You cannot follow yourself but you can see your recent post in your Newsfeed.More importantly, Your profile visitor can see your post directly order by recent date in your profile
 
 6. Newsfeed order by recent follower post(backend side only)
 
