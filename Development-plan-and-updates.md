@@ -1,5 +1,5 @@
 # Things that I have done.
-                                                                         backend
+                                                       backend
  I started from the backend where everything almost completed such as 
 
 1. Database link to python Django
@@ -20,20 +20,20 @@ You cannot follow yourself but you can see your recent post in your Newsfeed.Mor
 7. Trending, Popular post(backend and some html only)
 
 
-                                                                          Frontend
+                                                       Frontend
 
 1. Frontend for signup, login, logout and passwordchange using bootstrap and css only
 
 2. Just some bootstrap functions in all pages to view retrieve data of queryset from database
 
 # Things that I haven't done.
-                                                                            Backend
+                                                         Backend
 
 1. Direct post from page
 2. Direct Edit Profile from Page
 3. API Testing
 
-                                                                            Frontend
+                                                         Frontend
 
 1. well manage responsive page
 2. UI/frontend Testing
