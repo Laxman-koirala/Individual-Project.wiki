@@ -39,11 +39,17 @@ Frontend: HTML, CSS, Bootstrap, JS, jquery
 
 # Advantage
 1.Increase brand awareness.
+
 2.Build relationships.
+
 3.Gain valuable customer data.
+
 4.Improve search ranking.
+
 5.Increase website traffic.
+
 6.Improve customer service.
+
 7.Cheaper and targeted advertisement.
 
 
