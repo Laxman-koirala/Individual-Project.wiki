@@ -38,12 +38,14 @@ You cannot follow yourself but you can see your recent post in your Newsfeed.Mor
 1. well manage responsive page
 2. UI/frontend Testing
 
-# Thinks to be done by 24.03.2020
+# Thinks to be done by 24.10.2020
 
 1. Direct post from page
 2. Frontend part (approx 70%)
 
-
+# Latest update - 27.10.2020
+1. Frontend part almost done (approx 90%)
+2. Backend part completed
 
 
 
