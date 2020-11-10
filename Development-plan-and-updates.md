@@ -7,13 +7,13 @@
 3. Sign in, Sign up, logout, password change 
 4. Security System:
 
-URL patterns security for example if someone wants to go directly without login by doing like http://127.0.0.1:8000/newsfeed/ then patterns only allow when he/she is authenticated. In other hand, if a user is logged in and wants to go signup page like http://127.0.0.1:8000/signup/ then it doesn't allow. The user must be logout.
+URL patterns security for example if someone wants to go directly without login by doing like http://127.0.0.1:8000/newsfeed/ then patterns only allow when he/she is authenticated. On the other hand, if a user is logged in and wants to go signup page like http://127.0.0.1:8000/signup/ then it doesn't allow. The user must be logout.
 
 For more security, raw passwords are not stored in the database. Instead of that hash passwords are stored. 
 
-5. Follow following functionality
+5. Follow the following functionality
 
-You cannot follow yourself but you can see your recent post in your Newsfeed.More importantly, Your profile visitor can see your post directly order by recent date in your profile
+You cannot follow yourself but you can see your recent post in your Newsfeed. More importantly, Your profile visitor can see your post directly order by recent date in your profile
 
 6. Newsfeed order by recent follower post(backend side only)
 
@@ -46,6 +46,9 @@ You cannot follow yourself but you can see your recent post in your Newsfeed.Mor
 # Latest update - 27.10.2020
 1. Frontend part almost done (approx 90%)
 2. Backend part completed
+
+# Latest update - 10.11.2020
+1. Everything has been completed including testing
 
 
 
