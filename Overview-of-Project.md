@@ -35,7 +35,7 @@ Date: Date of post uploaded
 # Technology use
 Backend: Python, Django, Django administration, Sqlite
 
-Frontend: HTML, CSS, Bootstrap, JS, jquery
+Frontend: HTML, CSS, Bootstrap
 
 # Advantage
 1.Increase brand awareness.
